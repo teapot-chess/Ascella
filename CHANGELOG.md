@@ -19,6 +19,8 @@ See [docs/releasing.md](docs/releasing.md).
 
 ## [Unreleased]
 
+- [Security] yaml_elixir 2.13.0 (EEF-CVE-2026-140436), Phoenix 1.8.18 and LiveView 1.2.16 (EEF-CVE-2026-144442).
+
 - [Removed] **Four things nobody called.** A raising twin of the data-directory guard (and its exception), a lookup of a target's system by its name, a form-error helper and a LiveComponent entry point, all left over from scaffolding or ambitions. The sweep found nothing slow.
 
 ## [0.5.1] - 2026-11-24
