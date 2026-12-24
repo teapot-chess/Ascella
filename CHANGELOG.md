@@ -19,6 +19,7 @@ See [docs/releasing.md](docs/releasing.md).
 
 ## [Unreleased]
 
+- [Security] Built with Erlang/OTP 29.2.1. The one before could accept a server that shows no certificate (CVE-2026-89422).
 - [Security] yaml_elixir 2.13.0 (EEF-CVE-2026-140436), Phoenix 1.8.18 and LiveView 1.2.16 (EEF-CVE-2026-144442).
 
 - [Removed] **Four things nobody called.** A raising twin of the data-directory guard (and its exception), a lookup of a target's system by its name, a form-error helper and a LiveComponent entry point, all left over from scaffolding or ambitions. The sweep found nothing slow.
