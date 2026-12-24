@@ -12,7 +12,7 @@ with a Mac still has to confirm.
 |---|---|
 | Apple Silicon (M1 and later) | `ascella-macos-aarch64.zip`, built on `macos-15` |
 | Intel | `ascella-macos-x86_64.zip`, built on `macos-15-intel`, only for a release or a hand-started run |
-| Runtime | Erlang/OTP 29.0.5 compiled on the runner by `rel/macos/build_otp.sh`, for macOS 11, with OpenSSL 3.5 compiled the same way and linked into `crypto` statically; Elixir 1.20 from its own precompiled zip. Cached, so only the first run with a given set of versions pays. Linux and Windows use `erlef/setup-beam`; on macOS that would be `erlef/otp_builds`, which is built for macOS 15 (see [Why the runtime is built here](#why-the-runtime-is-built-here)) |
+| Runtime | Erlang/OTP 29.2.1 compiled on the runner by `rel/macos/build_otp.sh`, for macOS 11, with OpenSSL 3.5 compiled the same way and linked into `crypto` statically; Elixir 1.20 from its own precompiled zip. Cached, so only the first run with a given set of versions pays. Linux and Windows use `erlef/setup-beam`; on macOS that would be `erlef/otp_builds`, which is built for macOS 15 (see [Why the runtime is built here](#why-the-runtime-is-built-here)) |
 | Oldest macOS | Apple Silicon: 11 (Big Sur); Intel: 10.13 (High Sierra), see [Intel Macs](#intel-macs). The Apple Silicon build is Everything compiled on the runner is built for it (`MACOSX_DEPLOYMENT_TARGET=11.0`, or the Intel target's `macos_min` in the workflow), and `build_app.sh` fails the build, naming the files, if any binary asks for newer; what they accept goes into `Info.plist` |
 | Signed | Developer ID, hardened runtime, notarised and stapled - see [Installing Ascella the first time](#installing-ascella-the-first-time) |
 
