@@ -11,7 +11,7 @@ msgstr ""
 "Language: nl\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/ascella_web/words.ex:183
+#: lib/ascella_web/words.ex:191
 #, elixir-autogen, elixir-format
 msgid "%{program} stopped with code %{status}."
 msgstr "%{program} stopte met code %{status}."
@@ -47,7 +47,7 @@ msgstr "Ascella is al bezig met dat programma."
 msgid "Ascella is updating itself. This page comes back in a minute."
 msgstr "Ascella werkt zichzelf bij. Deze pagina is over een minuut terug."
 
-#: lib/ascella_web/words.ex:128
+#: lib/ascella_web/words.ex:136
 #, elixir-autogen, elixir-format
 msgid "Ascella runs as root and will not start apps as root. Set ASCELLA_RUN_AS to a user."
 msgstr "Ascella draait als root en start geen programma's als root. Zet ASCELLA_RUN_AS op een gebruiker."
@@ -62,7 +62,7 @@ msgstr "Ascella antwoordt niet meer"
 msgid "Asking GitHub."
 msgstr "GitHub wordt gevraagd."
 
-#: lib/ascella_web/live/home_live.ex:635
+#: lib/ascella_web/live/home_live.ex:644
 #, elixir-autogen, elixir-format
 msgid "Back to %{version}"
 msgstr "Terug naar %{version}"
@@ -72,7 +72,7 @@ msgstr "Terug naar %{version}"
 msgid "Check for updates"
 msgstr "Zoek naar updates"
 
-#: lib/ascella_web/words.ex:250
+#: lib/ascella_web/words.ex:258
 #, elixir-autogen, elixir-format
 msgid "Could not ask GitHub"
 msgstr "GitHub was niet bereikbaar"
@@ -82,7 +82,7 @@ msgstr "GitHub was niet bereikbaar"
 msgid "Everything is up to date."
 msgstr "Alles is bij."
 
-#: lib/ascella_web/words.ex:80
+#: lib/ascella_web/words.ex:88
 #, elixir-autogen, elixir-format
 msgid "GitHub answered %{status}. Nothing was changed."
 msgstr "GitHub antwoordde %{status}. Er is niets veranderd."
@@ -92,7 +92,7 @@ msgstr "GitHub antwoordde %{status}. Er is niets veranderd."
 msgid "GitHub could not be reached. Nothing was changed."
 msgstr "GitHub was niet bereikbaar. Er is niets veranderd."
 
-#: lib/ascella_web/live/home_live.ex:633
+#: lib/ascella_web/live/home_live.ex:642
 #, elixir-autogen, elixir-format
 msgid "Go back to %{version}?"
 msgstr "Terug naar %{version}?"
@@ -102,7 +102,7 @@ msgstr "Terug naar %{version}?"
 msgid "Going back"
 msgstr "Gaat terug"
 
-#: lib/ascella_web/words.ex:152
+#: lib/ascella_web/words.ex:160
 #, elixir-autogen, elixir-format
 msgid "Going back is not possible for this kind of install."
 msgstr "Teruggaan kan niet bij dit soort installatie."
@@ -119,7 +119,7 @@ msgstr "Hulp"
 msgid "How to update"
 msgstr "Zo werk je bij"
 
-#: lib/ascella_web/live/home_live.ex:564
+#: lib/ascella_web/live/home_live.ex:573
 #, elixir-autogen, elixir-format
 msgid "Install"
 msgstr "Installeren"
@@ -144,22 +144,22 @@ msgstr "Van hieruit geïnstalleerd, bijgewerkt, gestart en gestopt. Hun gegevens
 msgid "Installing"
 msgstr "Installeert"
 
-#: lib/ascella_web/words.ex:102
+#: lib/ascella_web/words.ex:110
 #, elixir-autogen, elixir-format
 msgid "It did not stop within a minute, so it was left as it was. Stop it yourself, then try again."
 msgstr "Het stopte niet binnen een minuut, dus het bleef zoals het was. Stop het zelf en probeer het opnieuw."
 
-#: lib/ascella_web/words.ex:111
+#: lib/ascella_web/words.ex:119
 #, elixir-autogen, elixir-format
 msgid "It is installed for everyone on this PC. Update it with the .msi, as an administrator."
 msgstr "Het is geïnstalleerd voor iedereen op deze pc. Werk het bij met de .msi, als beheerder."
 
-#: lib/ascella_web/words.ex:154
+#: lib/ascella_web/words.ex:162
 #, elixir-autogen, elixir-format
 msgid "It is not installed."
 msgstr "Het is niet geïnstalleerd."
 
-#: lib/ascella_web/words.ex:107
+#: lib/ascella_web/words.ex:115
 #, elixir-autogen, elixir-format
 msgid "Its window could not be found to close it. Stop it yourself, then try again."
 msgstr "Het venster om het te sluiten werd niet gevonden. Stop het zelf en probeer het opnieuw."
@@ -179,7 +179,7 @@ msgstr "Linux en Raspberry Pi: de eigen installatie- en updatescripts van het pr
 msgid "Mac: the app is downloaded, checked, unpacked and put in Applications in place of the old one. Because Ascella fetched it, the Mac does not block it as a download from the internet."
 msgstr "Mac: de app wordt gedownload, gecontroleerd, uitgepakt en in Programma's gezet in plaats van de oude. Omdat Ascella hem ophaalde, blokkeert de Mac hem niet als download van het internet."
 
-#: lib/ascella_web/words.ex:168
+#: lib/ascella_web/words.ex:176
 #, elixir-autogen, elixir-format
 msgid "No Applications folder here can be written to."
 msgstr "Geen enkele Programma's-map hier is beschrijfbaar."
@@ -204,7 +204,7 @@ msgstr "Er is nog geen release bekend. Zoek eerst naar updates."
 msgid "Not installed"
 msgstr "Niet geïnstalleerd"
 
-#: lib/ascella_web/words.ex:249
+#: lib/ascella_web/words.ex:257
 #, elixir-autogen, elixir-format
 msgid "Nothing published yet"
 msgstr "Nog niets gepubliceerd"
@@ -219,7 +219,7 @@ msgstr "Alleen uit de eigen releases van elk programma op GitHub, via HTTPS. Elk
 msgid "Only this computer"
 msgstr "Alleen deze computer"
 
-#: lib/ascella_web/live/home_live.ex:613
+#: lib/ascella_web/live/home_live.ex:622
 #, elixir-autogen, elixir-format
 msgid "Open"
 msgstr "Openen"
@@ -229,12 +229,12 @@ msgstr "Openen"
 msgid "Per computer"
 msgstr "Per computer"
 
-#: lib/ascella_web/words.ex:117
+#: lib/ascella_web/words.ex:125
 #, elixir-autogen, elixir-format
 msgid "Refused: %{file} lies in the install folder %{folder}, which an update may remove. Move the data out first."
 msgstr "Geweigerd: %{file} staat in de installatiemap %{folder}, die een update kan verwijderen. Verplaats de gegevens eerst."
 
-#: lib/ascella_web/words.ex:124
+#: lib/ascella_web/words.ex:132
 #, elixir-autogen, elixir-format
 msgid "Refused: that would touch %{dir}, the data of %{app}."
 msgstr "Geweigerd: dat zou %{dir} raken, de gegevens van %{app}."
@@ -244,7 +244,7 @@ msgstr "Geweigerd: dat zou %{dir} raken, de gegevens van %{app}."
 msgid "Running"
 msgstr "Draait"
 
-#: lib/ascella_web/live/home_live.ex:591
+#: lib/ascella_web/live/home_live.ex:600
 #, elixir-autogen, elixir-format
 msgid "Start"
 msgstr "Starten"
@@ -255,7 +255,7 @@ msgid "Starting"
 msgstr "Start"
 
 #: lib/ascella_web/live/home_live.ex:391
-#: lib/ascella_web/live/home_live.ex:602
+#: lib/ascella_web/live/home_live.ex:611
 #, elixir-autogen, elixir-format
 msgid "Stop"
 msgstr "Stoppen"
@@ -270,12 +270,12 @@ msgstr "Gestopt"
 msgid "Stopping"
 msgstr "Stopt"
 
-#: lib/ascella_web/words.ex:153
+#: lib/ascella_web/words.ex:161
 #, elixir-autogen, elixir-format
 msgid "That version is already installed."
 msgstr "Die versie is al geïnstalleerd."
 
-#: lib/ascella_web/words.ex:171
+#: lib/ascella_web/words.ex:179
 #, elixir-autogen, elixir-format
 msgid "The download changed after it was checked, and was not run."
 msgstr "De download veranderde na de controle, en is niet uitgevoerd."
@@ -285,7 +285,7 @@ msgstr "De download veranderde na de controle, en is niet uitgevoerd."
 msgid "The download does not match its checksum. Nothing was changed."
 msgstr "De download klopt niet met zijn checksum. Er is niets veranderd."
 
-#: lib/ascella_web/words.ex:165
+#: lib/ascella_web/words.ex:173
 #, elixir-autogen, elixir-format
 msgid "The download holds another version than its release says."
 msgstr "De download bevat een andere versie dan de release zegt."
@@ -305,18 +305,18 @@ msgstr "Het bestand staat niet in de checksums van de release, dus het is niet g
 msgid "The hall's programs"
 msgstr "De programma's van de zaal"
 
-#: lib/ascella_web/words.ex:82
+#: lib/ascella_web/words.ex:90
 #, elixir-autogen, elixir-format
 msgid "The release has no file for this computer."
 msgstr "De release heeft geen bestand voor deze computer."
 
-#: lib/ascella_web/words.ex:159
-#: lib/ascella_web/words.ex:237
+#: lib/ascella_web/words.ex:167
+#: lib/ascella_web/words.ex:245
 #, elixir-autogen, elixir-format
 msgid "There is no build for this computer."
 msgstr "Er is geen versie voor deze computer."
 
-#: lib/ascella_web/words.ex:151
+#: lib/ascella_web/words.ex:159
 #, elixir-autogen, elixir-format
 msgid "There is no previous version to go back to."
 msgstr "Er is geen vorige versie om naar terug te gaan."
@@ -347,7 +347,7 @@ msgstr "Onbekende versie"
 msgid "Update all"
 msgstr "Alles bijwerken"
 
-#: lib/ascella_web/live/home_live.ex:580
+#: lib/ascella_web/live/home_live.ex:589
 #, elixir-autogen, elixir-format
 msgid "Update to %{version}"
 msgstr "Bijwerken naar %{version}"
@@ -373,7 +373,7 @@ msgstr "Wat Ascella doet"
 msgid "Where the files come from"
 msgstr "Waar de bestanden vandaan komen"
 
-#: lib/ascella_web/words.ex:162
+#: lib/ascella_web/words.ex:170
 #, elixir-autogen, elixir-format
 msgid "Windows did not say where LOCALAPPDATA is."
 msgstr "Windows zei niet waar LOCALAPPDATA is."
@@ -398,7 +398,7 @@ msgstr "sluiten"
 msgid "new"
 msgstr "nieuw"
 
-#: lib/ascella_web/live/home_live.ex:523
+#: lib/ascella_web/live/home_live.ex:532
 #, elixir-autogen, elixir-format
 msgid "Also delete its data"
 msgstr "Verwijder ook de gegevens"
@@ -418,8 +418,8 @@ msgstr "Ascella kan zichzelf niet verwijderen terwijl het draait, en een program
 msgid "Back to the help"
 msgstr "Terug naar de hulp"
 
-#: lib/ascella_web/live/home_live.ex:500
-#: lib/ascella_web/live/home_live.ex:537
+#: lib/ascella_web/live/home_live.ex:509
+#: lib/ascella_web/live/home_live.ex:546
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr "Annuleren"
@@ -454,7 +454,7 @@ msgstr "In het Startmenu"
 msgid "In the applications menu"
 msgstr "In het programmamenu"
 
-#: lib/ascella_web/words.ex:144
+#: lib/ascella_web/words.ex:152
 #, elixir-autogen, elixir-format
 msgid "It is installed for everyone on this PC. Remove it with the .msi, as an administrator."
 msgstr "Het is voor iedereen op deze pc geïnstalleerd. Verwijder het met de .msi, als beheerder."
@@ -465,7 +465,7 @@ msgstr "Het is voor iedereen op deze pc geïnstalleerd. Verwijder het met de .ms
 msgid "Its data stays in %{folder}. Delete that folder yourself if you want it gone."
 msgstr "De gegevens blijven in %{folder}. Verwijder die map zelf als je ze kwijt wilt."
 
-#: lib/ascella_web/words.ex:149
+#: lib/ascella_web/words.ex:157
 #, elixir-autogen, elixir-format
 msgid "Its uninstaller ran, but the program is still there. Look again in a minute."
 msgstr "Het verwijderprogramma heeft gedraaid, maar het programma staat er nog. Kijk over een minuut nog eens."
@@ -475,7 +475,7 @@ msgstr "Het verwijderprogramma heeft gedraaid, maar het programma staat er nog. 
 msgid "Keep in the Dock"
 msgstr "Houd in het Dock"
 
-#: lib/ascella_web/live/home_live.ex:479
+#: lib/ascella_web/live/home_live.ex:488
 #, elixir-autogen, elixir-format
 msgid "Last check. This deletes the data of %{name} for good: tournaments, games, settings. There is no Bin for it."
 msgstr "Laatste controle. Dit verwijdert de gegevens van %{name} definitief: toernooien, partijen, instellingen. Er is geen prullenmand voor."
@@ -490,7 +490,7 @@ msgstr "%{name} makkelijk te starten maken?"
 msgid "No thanks"
 msgstr "Nee, bedankt"
 
-#: lib/ascella_web/words.ex:140
+#: lib/ascella_web/words.ex:148
 #, elixir-autogen, elixir-format
 msgid "Not removed: %{path} is not in a folder Ascella makes shortcuts in."
 msgstr "Niet verwijderd: %{path} staat niet in een map waarin Ascella snelkoppelingen maakt."
@@ -520,13 +520,13 @@ msgstr "Open bij het inloggen"
 msgid "Quit Ascella from the Dock or its menu."
 msgstr "Sluit Ascella af via het Dock of het menu."
 
-#: lib/ascella_web/live/home_live.ex:528
-#: lib/ascella_web/live/home_live.ex:623
+#: lib/ascella_web/live/home_live.ex:537
+#: lib/ascella_web/live/home_live.ex:632
 #, elixir-autogen, elixir-format
 msgid "Remove"
 msgstr "Verwijderen"
 
-#: lib/ascella_web/live/home_live.ex:505
+#: lib/ascella_web/live/home_live.ex:514
 #, elixir-autogen, elixir-format
 msgid "Remove %{name}? It is stopped first, and the shortcuts Ascella made for it go too. Its data (tournaments, games, settings) is kept in its own folders, outside the program, so removing it takes none of that."
 msgstr "%{name} verwijderen? Het wordt eerst gestopt, en de snelkoppelingen die Ascella ervoor maakte gaan ook weg. De gegevens (toernooien, partijen, instellingen) staan in eigen mappen buiten het programma, dus daar gaat niets van mee."
@@ -537,7 +537,7 @@ msgstr "%{name} verwijderen? Het wordt eerst gestopt, en de snelkoppelingen die 
 msgid "Remove Ascella"
 msgstr "Ascella verwijderen"
 
-#: lib/ascella_web/live/home_live.ex:492
+#: lib/ascella_web/live/home_live.ex:501
 #, elixir-autogen, elixir-format
 msgid "Remove it and delete the data"
 msgstr "Verwijder het en wis de gegevens"
@@ -573,12 +573,12 @@ msgstr "Snelkoppelingen"
 msgid "Show the shortcut"
 msgstr "Toon de snelkoppeling"
 
-#: lib/ascella_web/words.ex:133
+#: lib/ascella_web/words.ex:141
 #, elixir-autogen, elixir-format
 msgid "Something with that name is already there, not made by Ascella. Left alone."
 msgstr "Er staat al iets met die naam, niet door Ascella gemaakt. Met rust gelaten."
 
-#: lib/ascella_web/words.ex:135
+#: lib/ascella_web/words.ex:143
 #, elixir-autogen, elixir-format
 msgid "That is not possible on this computer."
 msgstr "Dat kan niet op deze computer."
@@ -588,12 +588,12 @@ msgstr "Dat kan niet op deze computer."
 msgid "That stops and removes the service and the program. Its data stays in %{folder}; delete it yourself if you want it gone."
 msgstr "Dat stopt en verwijdert de dienst en het programma. De gegevens blijven in %{folder}; verwijder ze zelf als je ze kwijt wilt."
 
-#: lib/ascella_web/words.ex:137
+#: lib/ascella_web/words.ex:145
 #, elixir-autogen, elixir-format
 msgid "The shortcut was not made."
 msgstr "De snelkoppeling is niet gemaakt."
 
-#: lib/ascella_web/words.ex:136
+#: lib/ascella_web/words.ex:144
 #, elixir-autogen, elixir-format
 msgid "There is nothing to start from a shortcut."
 msgstr "Er valt niets te starten vanuit een snelkoppeling."
@@ -618,17 +618,17 @@ msgstr "Ja, zet het in het Startmenu"
 msgid "Yes, put it in the applications menu"
 msgstr "Ja, zet het in het programmamenu"
 
-#: lib/ascella_web/words.ex:85
+#: lib/ascella_web/words.ex:93
 #, elixir-autogen, elixir-format
 msgid "%{name} is open. Close %{name} first, then update."
 msgstr "%{name} staat open. Sluit %{name} eerst, en werk daarna bij."
 
-#: lib/ascella_web/words.ex:89
+#: lib/ascella_web/words.ex:97
 #, elixir-autogen, elixir-format
 msgid "%{program} did not answer in time, so Ascella gave up waiting. Nothing was changed after that point; try again."
 msgstr "%{program} antwoordde niet op tijd, dus Ascella geeft het wachten op. Daarna is niets meer veranderd; probeer het opnieuw."
 
-#: lib/ascella_web/words.ex:96
+#: lib/ascella_web/words.ex:104
 #, elixir-autogen, elixir-format
 msgid "There is no way back for this program: updating changes its database, and an older version cannot read that."
 msgstr "Voor dit programma is geen weg terug: een update verandert zijn database, en een oudere versie kan die niet lezen."
@@ -638,12 +638,12 @@ msgstr "Voor dit programma is geen weg terug: een update verandert zijn database
 msgid "There is no way back to an older version: updating changes its database."
 msgstr "Er is geen weg terug naar een oudere versie: een update verandert de database."
 
-#: lib/ascella_web/words.ex:175
+#: lib/ascella_web/words.ex:183
 #, elixir-autogen, elixir-format
 msgid "%{program} stopped right after it started. What it said: %{tail}"
 msgstr "%{program} stopte meteen na het starten. Wat het zei: %{tail}"
 
-#: lib/ascella_web/words.ex:177
+#: lib/ascella_web/words.ex:185
 #, elixir-autogen, elixir-format
 msgid "(nothing)"
 msgstr "(niets)"
@@ -763,7 +763,7 @@ msgstr "Mac: Ascella zet de nieuwe Ascella.app in dezelfde map op de plaats van 
 msgid "No build for Intel Macs yet."
 msgstr "Nog geen versie voor Intel-Macs."
 
-#: lib/ascella_web/words.ex:158
+#: lib/ascella_web/words.ex:166
 #, elixir-autogen, elixir-format
 msgid "There is no build for Intel Macs yet."
 msgstr "Er is nog geen versie voor Intel-Macs."
@@ -773,102 +773,102 @@ msgstr "Er is nog geen versie voor Intel-Macs."
 msgid "Which Mac: Ascella runs on Apple Silicon Macs from macOS 11 and on Intel Macs from macOS 10.13, and picks the build that fits the Mac it is on. The other programs have no Intel build yet; their tile says so instead of downloading one that would not open."
 msgstr "Welke Mac: Ascella draait op Apple Silicon-Macs vanaf macOS 11 en op Intel-Macs vanaf macOS 10.13, en kiest de versie die bij je Mac past. De andere programma's hebben nog geen Intel-versie; hun tegel zegt dat in plaats van er een te downloaden die niet zou openen."
 
-#: lib/ascella_web/live/home_live.ex:682
+#: lib/ascella_web/live/home_live.ex:691
 #, elixir-autogen, elixir-format
 msgid "GitHub has no notes for this update."
 msgstr "GitHub heeft geen notities bij deze update."
 
-#: lib/ascella_web/live/home_live.ex:672
+#: lib/ascella_web/live/home_live.ex:681
 #, elixir-autogen, elixir-format
 msgid "Reading the release notes"
 msgstr "De release-notities worden gelezen"
 
-#: lib/ascella_web/live/home_live.ex:676
+#: lib/ascella_web/live/home_live.ex:685
 #, elixir-autogen, elixir-format
 msgid "The release notes could not be fetched from GitHub. The update works without them."
 msgstr "De release-notities konden niet van GitHub worden gehaald. De update werkt ook zonder."
 
-#: lib/ascella_web/live/home_live.ex:658
+#: lib/ascella_web/live/home_live.ex:667
 #, elixir-autogen, elixir-format
 msgid "What's new"
 msgstr "Wat is er nieuw"
 
-#: lib/ascella_web/words.ex:236
+#: lib/ascella_web/words.ex:244
 #, elixir-autogen, elixir-format
 msgid "A file or folder that is needed is not there."
 msgstr "Een bestand of map die nodig is, ontbreekt."
 
-#: lib/ascella_web/words.ex:215
+#: lib/ascella_web/words.ex:223
 #, elixir-autogen, elixir-format
 msgid "Ascella does not know that program."
 msgstr "Ascella kent dat programma niet."
 
-#: lib/ascella_web/words.ex:235
+#: lib/ascella_web/words.ex:243
 #, elixir-autogen, elixir-format
 msgid "Ascella is not allowed to do that here (permission denied)."
 msgstr "Ascella mag dat hier niet doen (toegang geweigerd)."
 
-#: lib/ascella_web/words.ex:228
+#: lib/ascella_web/words.ex:236
 #, elixir-autogen, elixir-format
 msgid "The download has a file that would land outside its folder (%{name}), and was refused."
 msgstr "De download bevat een bestand dat buiten zijn map zou terechtkomen (%{name}) en is geweigerd."
 
-#: lib/ascella_web/words.ex:207
+#: lib/ascella_web/words.ex:215
 #, elixir-autogen, elixir-format
 msgid "The download has no install script, so nothing was installed."
 msgstr "De download heeft geen installatiescript, dus er is niets geïnstalleerd."
 
-#: lib/ascella_web/words.ex:204
+#: lib/ascella_web/words.ex:212
 #, elixir-autogen, elixir-format
 msgid "The download has no start file for this program."
 msgstr "De download heeft geen startbestand voor dit programma."
 
-#: lib/ascella_web/words.ex:210
+#: lib/ascella_web/words.ex:218
 #, elixir-autogen, elixir-format
 msgid "The download has no update script, so nothing was updated."
 msgstr "De download heeft geen updatescript, dus er is niets bijgewerkt."
 
-#: lib/ascella_web/words.ex:244
+#: lib/ascella_web/words.ex:252
 #, elixir-autogen, elixir-format
 msgid "The download is larger than anything this release publishes, and was stopped."
 msgstr "De download is groter dan alles wat deze release publiceert en is gestopt."
 
-#: lib/ascella_web/words.ex:233
+#: lib/ascella_web/words.ex:241
 #, elixir-autogen, elixir-format
 msgid "The download is not a zip file that can be opened."
 msgstr "De download is geen zipbestand dat geopend kan worden."
 
-#: lib/ascella_web/words.ex:222
+#: lib/ascella_web/words.ex:230
 #, elixir-autogen, elixir-format
 msgid "The new version could not be put in place (%{why}). The old one was kept."
 msgstr "De nieuwe versie kon niet op haar plaats worden gezet (%{why}). De oude is bewaard."
 
-#: lib/ascella_web/words.ex:212
+#: lib/ascella_web/words.ex:220
 #, elixir-autogen, elixir-format
 msgid "The program started, but did not say which process it is."
 msgstr "Het programma is gestart, maar zei niet welk proces het is."
 
-#: lib/ascella_web/words.ex:214
+#: lib/ascella_web/words.ex:222
 #, elixir-autogen, elixir-format
 msgid "The release could not be read."
 msgstr "De release kon niet worden gelezen."
 
-#: lib/ascella_web/words.ex:234
+#: lib/ascella_web/words.ex:242
 #, elixir-autogen, elixir-format
 msgid "There is nothing to show for that."
 msgstr "Daar is niets over te laten zien."
 
-#: lib/ascella_web/words.ex:218
+#: lib/ascella_web/words.ex:226
 #, elixir-autogen, elixir-format
 msgid "This copy cannot update itself: download the new version and replace this one."
 msgstr "Deze kopie kan zichzelf niet bijwerken: download de nieuwe versie en vervang deze."
 
-#: lib/ascella_web/words.ex:241
+#: lib/ascella_web/words.ex:249
 #, elixir-autogen, elixir-format
 msgid "This needs the program unzip. Install it (sudo apt install unzip) and try again."
 msgstr "Hiervoor is het programma unzip nodig. Installeer het (sudo apt install unzip) en probeer opnieuw."
 
-#: lib/ascella_web/words.ex:187
+#: lib/ascella_web/words.ex:195
 #, elixir-autogen, elixir-format
 msgid "What it said: %{tail}"
 msgstr "Wat het zei: %{tail}"
@@ -888,12 +888,47 @@ msgstr "Ascella antwoordt alleen op deze computer: open http://localhost:%{port}
 msgid "Ascella wants its key. Open it with: sh /opt/ascella/current/ascella.sh open"
 msgstr "Ascella wil zijn sleutel hebben. Open de pagina met: sh /opt/ascella/current/ascella.sh open"
 
-#: lib/ascella_web/words.ex:199
+#: lib/ascella_web/words.ex:207
 #, elixir-autogen, elixir-format
 msgid "Windows could not start %{program} (error %{code})."
 msgstr "Windows kon %{program} niet starten (fout %{code})."
 
-#: lib/ascella_web/words.ex:192
+#: lib/ascella_web/words.ex:200
 #, elixir-autogen, elixir-format
 msgid "Windows refused to start %{program} (access denied). An antivirus program may have blocked it."
 msgstr "Windows weigerde %{program} te starten (toegang geweigerd). Misschien heeft een antivirusprogramma het tegengehouden."
+
+#: lib/ascella_web/words.ex:265
+#, elixir-autogen, elixir-format
+msgid "%{host} did not answer in time. The network here may be slow, or block it."
+msgstr "%{host} antwoordde niet op tijd. Het netwerk hier is misschien traag, of blokkeert het."
+
+#: lib/ascella_web/live/home_live.ex:475
+#, elixir-autogen, elixir-format
+msgid "Download it yourself"
+msgstr "Zelf downloaden"
+
+#: lib/ascella_web/words.ex:85
+#, elixir-autogen, elixir-format
+msgid "It was tried more than once. Nothing was changed."
+msgstr "Dat is meer dan één keer geprobeerd. Er is niets veranderd."
+
+#: lib/ascella_web/words.ex:284
+#, elixir-autogen, elixir-format
+msgid "No secure connection to %{host}. Check this computer's clock; a virus scanner or the network may also be in between."
+msgstr "Geen beveiligde verbinding met %{host}. Kijk de klok van deze computer na; ook een virusscanner of het netwerk kan ertussen zitten."
+
+#: lib/ascella_web/words.ex:277
+#, elixir-autogen, elixir-format
+msgid "The connection to %{host} was refused. A firewall or virus scanner may be blocking it."
+msgstr "De verbinding met %{host} werd geweigerd. Een firewall of virusscanner houdt ze misschien tegen."
+
+#: lib/ascella_web/words.ex:261
+#, elixir-autogen, elixir-format
+msgid "The download from %{host} broke off."
+msgstr "De download van %{host} brak af."
+
+#: lib/ascella_web/words.ex:271
+#, elixir-autogen, elixir-format
+msgid "This network does not know %{host}. There is no internet, or it is blocked here."
+msgstr "Dit netwerk kent %{host} niet. Er is geen internet, of het is hier geblokkeerd."

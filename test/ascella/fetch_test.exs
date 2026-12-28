@@ -53,6 +53,44 @@ defmodule Ascella.FetchTest do
     refute File.exists?(Path.join(dir, "app.zip"))
   end
 
+  test "a download that breaks off is tried again", %{dir: dir} do
+    tries = :counters.new(1, [])
+    sums = FakeGitHub.sums(%{"app.zip" => "whole"})
+
+    Req.Test.stub(Ascella.GitHub, fn conn ->
+      if String.ends_with?(conn.request_path, "SHA256SUMS") do
+        Plug.Conn.send_resp(conn, 200, sums)
+      else
+        :counters.add(tries, 1, 1)
+
+        if :counters.get(tries, 1) < 3,
+          do: Req.Test.transport_error(conn, :closed),
+          else: Plug.Conn.send_resp(conn, 200, "whole")
+      end
+    end)
+
+    assert {:ok, %{path: path}} =
+             Fetch.download("Example/App", "v1.0.0", "app.zip", dir, @opts)
+
+    assert File.read!(path) == "whole"
+  end
+
+  test "one that keeps failing says why, on which server, and where to get it", %{dir: dir} do
+    for {reason, why} <- [timeout: :timeout, closed: :broke_off, nxdomain: :no_name] do
+      Req.Test.stub(Ascella.GitHub, &Req.Test.transport_error(&1, reason))
+
+      assert {:error, {:download_failed, ^why, "github.com", page} = failed} =
+               Fetch.download("Example/App", "v1.0.0", "app.zip", dir, @opts)
+
+      assert page == "https://github.com/Example/App/releases/tag/v1.0.0"
+      assert AscellaWeb.Words.reason(failed) =~ "github.com"
+      assert AscellaWeb.Words.by_hand(failed) == page
+      assert File.ls!(dir) -- ["SHA256SUMS"] == []
+    end
+
+    assert AscellaWeb.Words.by_hand(:not_found) == nil
+  end
+
   test "a redirect away from GitHub, or to plain HTTP, is refused", %{dir: dir} do
     for location <- [
           "https://evil.example/app.zip",

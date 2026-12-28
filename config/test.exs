@@ -26,6 +26,7 @@ config :phoenix,
 # data lives in tmp/, and Ascella.Apps neither looks nor asks unless told.
 config :ascella,
   runner: Ascella.FakeRunner,
+  download_waits: [0, 0],
   github_req_options: [plug: {Req.Test, Ascella.GitHub}],
   data_dir: Path.expand("../tmp/test-data", __DIR__),
   apps_auto: false,

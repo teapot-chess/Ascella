@@ -190,7 +190,10 @@ defmodule Ascella.Fetch do
   `{:ok, %{path, sha256}}`, or `{:error, reason}` with nothing left behind:
   `:no_checksums` (the release publishes none), `:not_in_checksums`,
   `{:checksum_mismatch, expected, actual}`, `{:redirect_refused, url}`, or
-  a transport error.
+  `{:download_failed, why, host, page}` when the line would not hold: `why` is
+  `:broke_off`, `:timeout`, `:no_name`, `:refused` or `:not_secure`, `host` the
+  server it was on, and `page` the release on GitHub, to download it by hand.
+  That one, and a server error, is tried again first (`:download_waits`).
   """
   # sobelow_skip ["Traversal.FileModule"]
   def download(repo, tag, name, dir, req_options \\ []) do
@@ -202,9 +205,9 @@ defmodule Ascella.Fetch do
     File.mkdir_p!(dir)
 
     result =
-      with :ok <- get_to_file("#{base}/SHA256SUMS", sums_path, req_options, :no_checksums),
+      with :ok <- persist("#{base}/SHA256SUMS", sums_path, req_options, :no_checksums),
            {:ok, expected} <- expected_sum(sums_path, name),
-           :ok <- get_to_file("#{base}/#{name}", part, req_options, :not_found),
+           :ok <- persist("#{base}/#{name}", part, req_options, :not_found),
            actual = sha256(part),
            :ok <- same(expected, actual),
            :ok <- File.rename(part, path) do
@@ -218,9 +221,44 @@ defmodule Ascella.Fetch do
       {:error, _} = error ->
         File.rm(part)
         File.rm(path)
-        error
+        explain(error, "https://github.com/#{repo}/releases/tag/#{tag}")
     end
   end
+
+  # A hall's line drops now and then, and one dropped connection used to be the
+  # end of the update. Every try writes the file from the start.
+  defp persist(url, path, req_options, missing, waits \\ nil) do
+    waits = waits || Application.get_env(:ascella, :download_waits, [2_000, 6_000])
+
+    case {get_to_file(url, path, req_options, missing), waits} do
+      {{:error, {kind, _, _}}, [wait | rest]} when kind == :transport ->
+        Process.sleep(wait)
+        persist(url, path, req_options, missing, rest)
+
+      {{:error, {:http, status}}, [wait | rest]} when status >= 500 ->
+        Process.sleep(wait)
+        persist(url, path, req_options, missing, rest)
+
+      {result, _waits} ->
+        result
+    end
+  end
+
+  defp explain({:error, {:transport, reason, host}}, page),
+    do: {:error, {:download_failed, why(reason), host, page}}
+
+  defp explain(error, _page), do: error
+
+  defp why(%{reason: reason}), do: why(reason)
+  defp why(:timeout), do: :timeout
+  defp why(:connect_timeout), do: :timeout
+  defp why(:nxdomain), do: :no_name
+
+  defp why(reason) when reason in [:econnrefused, :ehostunreach, :enetunreach, :eacces],
+    do: :refused
+
+  defp why({:tls_alert, _}), do: :not_secure
+  defp why(_other), do: :broke_off
 
   @doc "Whether the file at `path` still has the SHA-256 it was verified with. Asked again just before it is run."
   def still?(path, sha256), do: File.regular?(path) and sha256(path) == sha256
@@ -305,7 +343,7 @@ defmodule Ascella.Fetch do
           {:error, {:http, status}}
 
         {:error, reason} ->
-          {:error, {:offline, reason}}
+          {:error, {:transport, reason, URI.parse(url).host}}
       end
     end
   end
