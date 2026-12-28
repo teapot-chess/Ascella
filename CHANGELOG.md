@@ -19,6 +19,12 @@ See [docs/releasing.md](docs/releasing.md).
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-28
+
+- [Fix] **A download that breaks off is tried again**, twice, before Ascella gives up. One dropped connection in a hall used to be the end of the update.
+- [Fix] **"GitHub could not be reached" is no longer the answer to everything.** It was said about a GitHub that had just been reached, since the files come from a server with another name. Ascella now says what happened (it broke off, no answer in time, unknown here, refused, not secure) and on which server, so that whoever runs the network knows what to unblock.
+- [Feature] **"Download it yourself"** beside such a message goes to the release's page on GitHub.
+
 ## [0.5.2] - 2026-12-24
 
 - [Security] Phoenix 1.8.19, LiveView 1.2.18, Plug 1.21.0 and Mint 1.12.1, past this week's advisories (EEF-CVE-2026-134907, -140329, -147458, -155471 and a few smaller ones).

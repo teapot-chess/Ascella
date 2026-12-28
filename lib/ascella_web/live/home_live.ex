@@ -464,7 +464,16 @@ defmodule AscellaWeb.HomeLive do
                   </button>
                 </p>
               <% {:error, reason} -> %>
-                <p class="problem" id={"note-#{tile.app.id}"}>{Words.reason(reason)}</p>
+                <p class="problem" id={"note-#{tile.app.id}"}>
+                  {Words.reason(reason)}
+                  <a
+                    :if={Words.by_hand(reason)}
+                    id={"by-hand-#{tile.app.id}"}
+                    href={Words.by_hand(reason)}
+                    target="_blank"
+                    rel="noopener"
+                  >{gettext("Download it yourself")}</a>
+                </p>
               <% _none -> %>
             <% end %>
           </div>

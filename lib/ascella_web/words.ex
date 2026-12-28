@@ -76,6 +76,14 @@ defmodule AscellaWeb.Words do
 
   def reason({:offline, _}), do: gettext("GitHub could not be reached. Nothing was changed.")
 
+  # The page was asked of GitHub a moment before, so "GitHub could not be
+  # reached" sent people looking in the wrong place: the files come from a
+  # server of another name, which a hall's network or a virus scanner may stop.
+  def reason({:download_failed, why, host, _page}),
+    do:
+      failed(why, host) <>
+        " " <> gettext("It was tried more than once. Nothing was changed.")
+
   def reason({:http, status}),
     do: gettext("GitHub answered %{status}. Nothing was changed.", status: status)
 
@@ -248,4 +256,37 @@ defmodule AscellaWeb.Words do
 
   def latest_error(:no_release), do: gettext("Nothing published yet")
   def latest_error(_other), do: gettext("Could not ask GitHub")
+
+  defp failed(:broke_off, host),
+    do: gettext("The download from %{host} broke off.", host: host)
+
+  defp failed(:timeout, host),
+    do:
+      gettext("%{host} did not answer in time. The network here may be slow, or block it.",
+        host: host
+      )
+
+  defp failed(:no_name, host),
+    do:
+      gettext("This network does not know %{host}. There is no internet, or it is blocked here.",
+        host: host
+      )
+
+  defp failed(:refused, host),
+    do:
+      gettext(
+        "The connection to %{host} was refused. A firewall or virus scanner may be blocking it.",
+        host: host
+      )
+
+  defp failed(:not_secure, host),
+    do:
+      gettext(
+        "No secure connection to %{host}. Check this computer's clock; a virus scanner or the network may also be in between.",
+        host: host
+      )
+
+  @doc "The page to download a release from by hand, when Ascella could not; else nil."
+  def by_hand({:download_failed, _why, _host, page}), do: page
+  def by_hand(_reason), do: nil
 end
