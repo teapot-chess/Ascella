@@ -19,6 +19,8 @@ See [docs/releasing.md](docs/releasing.md).
 
 ## [Unreleased]
 
+## [0.5.4] - 2026-12-30
+
 - [Security] Mint 1.12.2, past EEF-CVE-2026-155482: a server could keep the program busy with a number that was too long.
 
 ## [0.5.3] - 2026-12-28
