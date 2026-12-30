@@ -19,6 +19,8 @@ See [docs/releasing.md](docs/releasing.md).
 
 ## [Unreleased]
 
+- [Security] Mint 1.12.2, past EEF-CVE-2026-155482: a server could keep the program busy with a number that was too long.
+
 ## [0.5.3] - 2026-12-28
 
 - [Fix] **A download that breaks off is tried again**, twice, before Ascella gives up. One dropped connection in a hall used to be the end of the update.
